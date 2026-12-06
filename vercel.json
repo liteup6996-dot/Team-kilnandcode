@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","framework":null,"buildCommand":"npm run build","outputDirectory":"public","functions":{"api/carbonflow.mjs":{"maxDuration":60,"includeFiles":"{public/**,vercel/schema.sql}"}},"rewrites":[{"source":"/","destination":"/api/carbonflow?__cf_path="},{"source":"/:path*","destination":"/api/carbonflow?__cf_path=:path*"}]}
